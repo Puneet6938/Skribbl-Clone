@@ -34,8 +34,6 @@ Open `http://localhost:5000`.
 
 ## Environment
 
-Copy `.env.example` to `.env` and set:
-
 ```bash
 PORT=5000
 CLIENT_ORIGIN=http://localhost:5173
